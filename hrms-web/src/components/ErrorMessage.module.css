@@ -1,0 +1,28 @@
+.wrapper {
+  padding: 1.25rem;
+  background: var(--error-bg);
+  border: 1px solid var(--danger);
+  border-radius: var(--radius);
+  text-align: center;
+}
+
+.message {
+  margin: 0 0 0.75rem 0;
+  color: var(--danger);
+  font-size: 0.9375rem;
+}
+
+.retry {
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--primary);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.25rem 0.5rem;
+}
+
+.retry:hover {
+  text-decoration: underline;
+}
